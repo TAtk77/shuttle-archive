@@ -1,0 +1,32 @@
+[
+  {
+    "id": "STS-1",
+    "orbiter": "Columbia",
+    "launchDate": "1981-04-12",
+    "launchPad": "39A",
+    "landingDate": "1981-04-14",
+    "landingSite": "Edwards AFB",
+    "crew": ["John Young", "Robert Crippen"],
+    "highlights": "First orbital flight of the Space Shuttle."
+  },
+  {
+    "id": "STS-7",
+    "orbiter": "Challenger",
+    "launchDate": "1983-06-18",
+    "launchPad": "39A",
+    "landingDate": "1983-06-24",
+    "landingSite": "Edwards AFB",
+    "crew": ["Robert Crippen", "Frederick Hauck", "John Fabian", "Sally Ride", "Norman Thagard"],
+    "highlights": "Sally Ride becomes the first American woman in space."
+  },
+  {
+    "id": "STS-135",
+    "orbiter": "Atlantis",
+    "launchDate": "2011-07-08",
+    "launchPad": "39A",
+    "landingDate": "2011-07-21",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Christopher Ferguson", "Douglas Hurley", "Sandra Magnus", "Rex Walheim"],
+    "highlights": "Final flight of the Space Shuttle program."
+  }
+]
