@@ -38,6 +38,96 @@
   "landingSite": null,
   "crew": ["Francis \"Dick\" Scobee", "Michael J. Smith", "Judith Resnik", "Ellison Onizuka", "Ronald McNair", "Gregory Jarvis", "Christa McAuliffe"],
   "highlights": "Challenger and her crew of seven were lost 73 seconds after launch."
-}
+},
+  {
+    "id": "STS-41-B",
+    "orbiter": "Challenger",
+    "launchDate": "1984-02-03",
+    "launchPad": "39A",
+    "landingDate": "1984-02-11",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Vance Brand", "Robert Gibson", "Bruce McCandless II", "Ronald McNair", "Robert Stewart"],
+    "highlights": "First untethered spacewalk using the Manned Maneuvering Unit, and the first shuttle landing at KSC."
+  },
+  {
+    "id": "STS-26",
+    "orbiter": "Discovery",
+    "launchDate": "1988-09-29",
+    "launchPad": "39B",
+    "landingDate": "1988-10-03",
+    "landingSite": "Edwards AFB",
+    "crew": ["Frederick Hauck", "Richard Covey", "John Lounge", "George Nelson", "David Hilmers"],
+    "highlights": "Return to flight after the Challenger accident."
+  },
+  {
+    "id": "STS-31",
+    "orbiter": "Discovery",
+    "launchDate": "1990-04-24",
+    "launchPad": "39B",
+    "landingDate": "1990-04-29",
+    "landingSite": "Edwards AFB",
+    "crew": ["Loren Shriver", "Charles Bolden", "Steven Hawley", "Bruce McCandless II", "Kathryn Sullivan"],
+    "highlights": "Deployed the Hubble Space Telescope."
+  },
+  {
+    "id": "STS-49",
+    "orbiter": "Endeavour",
+    "launchDate": "1992-05-07",
+    "launchPad": "39B",
+    "landingDate": "1992-05-16",
+    "landingSite": "Edwards AFB",
+    "crew": ["Daniel Brandenstein", "Kevin Chilton", "Pierre Thuot", "Kathryn Thornton", "Richard Hieb", "Thomas Akers", "Bruce Melnick"],
+    "highlights": "Endeavour's maiden flight. Rescued the Intelsat VI satellite with the first three-person spacewalk."
+  },
+  {
+    "id": "STS-95",
+    "orbiter": "Discovery",
+    "launchDate": "1998-10-29",
+    "launchPad": "39B",
+    "landingDate": "1998-11-07",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Curtis Brown", "Steven Lindsey", "Stephen Robinson", "Scott Parazynski", "Pedro Duque", "Chiaki Mukai", "John Glenn"],
+    "highlights": "John Glenn returns to space at age 77."
+  },
+  {
+    "id": "STS-88",
+    "orbiter": "Endeavour",
+    "launchDate": "1998-12-04",
+    "launchPad": "39A",
+    "landingDate": "1998-12-15",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Robert Cabana", "Frederick Sturckow", "Nancy Currie", "Jerry Ross", "James Newman", "Sergei Krikalev"],
+    "highlights": "First ISS assembly mission, connecting the Unity node to Russia's Zarya module."
+  },
+  {
+    "id": "STS-93",
+    "orbiter": "Columbia",
+    "launchDate": "1999-07-23",
+    "launchPad": "39B",
+    "landingDate": "1999-07-27",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Eileen Collins", "Jeffrey Ashby", "Steven Hawley", "Catherine Coleman", "Michel Tognini"],
+    "highlights": "Eileen Collins becomes the first woman to command a shuttle mission. Deployed the Chandra X-ray Observatory."
+  },
+  {
+    "id": "STS-107",
+    "orbiter": "Columbia",
+    "launchDate": "2003-01-16",
+    "launchPad": "39A",
+    "landingDate": null,
+    "landingSite": null,
+    "crew": ["Rick Husband", "William McCool", "Michael Anderson", "Kalpana Chawla", "David Brown", "Laurel Clark", "Ilan Ramon"],
+    "highlights": "Columbia and her crew of seven were lost during reentry on February 1, 2003."
+  },
+  {
+    "id": "STS-114",
+    "orbiter": "Discovery",
+    "launchDate": "2005-07-26",
+    "launchPad": "39B",
+    "landingDate": "2005-08-09",
+    "landingSite": "Edwards AFB",
+    "crew": ["Eileen Collins", "James Kelly", "Soichi Noguchi", "Stephen Robinson", "Andrew Thomas", "Wendy Lawrence", "Charles Camarda"],
+    "highlights": "Return to flight after the Columbia accident, commanded by Eileen Collins."
+  }
 
 ]
