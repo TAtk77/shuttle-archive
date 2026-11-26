@@ -62,3 +62,23 @@ header p { color: var(--muted); margin-top: 0; }
   color: var(--memorial);
   margin-bottom: 0.5rem;
 }
+
+.controls {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+#search {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #2a3350;
+  background: var(--card);
+  color: var(--text);
+}
+
+#search:focus { outline: 2px solid var(--accent); }
+
+#result-count, .no-results { color: var(--muted); }
