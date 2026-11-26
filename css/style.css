@@ -1,0 +1,64 @@
+:root {
+  --bg: #0b0f1a;
+  --card: #151b2c;
+  --text: #e6e9f0;
+  --muted: #8a93a8;
+  --accent: #4f8cff;
+  --memorial: #c9a54a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header {
+  padding: 2rem 1.5rem 1rem;
+  text-align: center;
+}
+
+header p { color: var(--muted); margin-top: 0; }
+
+#mission-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mission-card {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 1.25rem;
+  border-top: 4px solid var(--accent);
+}
+
+.mission-card h2 { margin: 0; font-size: 1.4rem; }
+.mission-card p { margin: 0.35rem 0; font-size: 0.95rem; }
+.orbiter { color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+.highlights { color: var(--muted); font-style: italic; margin-top: 0.75rem !important; }
+
+/* Memorial missions */
+.mission-card.memorial {
+  border-top-color: var(--memorial);
+  background: linear-gradient(180deg, #1c1a14, var(--card));
+}
+
+.mission-card.memorial .orbiter { color: var(--memorial); }
+
+.mission-card.memorial::before {
+  content: "In Memoriam";
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--memorial);
+  margin-bottom: 0.5rem;
+}

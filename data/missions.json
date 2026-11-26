@@ -28,5 +28,16 @@
     "landingSite": "Kennedy Space Center",
     "crew": ["Christopher Ferguson", "Douglas Hurley", "Sandra Magnus", "Rex Walheim"],
     "highlights": "Final flight of the Space Shuttle program."
-  }
+  },
+{
+  "id": "STS-51-L",
+  "orbiter": "Challenger",
+  "launchDate": "1986-01-28",
+  "launchPad": "39B",
+  "landingDate": null,
+  "landingSite": null,
+  "crew": ["Francis \"Dick\" Scobee", "Michael J. Smith", "Judith Resnik", "Ellison Onizuka", "Ronald McNair", "Gregory Jarvis", "Christa McAuliffe"],
+  "highlights": "Challenger and her crew of seven were lost 73 seconds after launch."
+}
+
 ]
