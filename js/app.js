@@ -1,20 +1,47 @@
 // 1. Grab the elements we need from the page
 const missionList = document.getElementById('mission-list');
 const searchInput = document.getElementById('search');
+const orbiterFilter = document.getElementById('orbiter-filter');
 const resultCount = document.getElementById('result-count');
 
-// 2. A place to keep ALL missions (search never changes this)
+// 2. A place to keep ALL missions (filters never change this)
 let allMissions = [];
 
-// 3. Load the data, sort it by date, show it
+// 3. Load the data, sort it, build the dropdown, show everything
 async function loadMissions() {
   const response = await fetch('data/missions.json');
   allMissions = await response.json();
   allMissions.sort((a, b) => a.launchDate.localeCompare(b.launchDate));
+  buildOrbiterOptions();
   renderMissions(allMissions);
 }
 
-// 4. Show a list of missions (whatever list we're given)
+// 4. Fill the dropdown with each orbiter that appears in the data
+function buildOrbiterOptions() {
+  const orbiters = [...new Set(allMissions.map(m => m.orbiter))].sort();
+  orbiters.forEach(name => {
+    orbiterFilter.innerHTML += `<option value="${name}">${name}</option>`;
+  });
+}
+
+// 5. Check BOTH filters and show the missions that pass
+function applyFilters() {
+  const term = searchInput.value.toLowerCase();
+  const orbiter = orbiterFilter.value;
+
+  const filtered = allMissions.filter(m => {
+    const matchesSearch = [m.id, m.orbiter, m.highlights, ...m.crew]
+      .join(' ')
+      .toLowerCase()
+      .includes(term);
+    const matchesOrbiter = orbiter === '' || m.orbiter === orbiter;
+    return matchesSearch && matchesOrbiter;
+  });
+
+  renderMissions(filtered);
+}
+
+// 6. Show a list of missions (whatever list we're given)
 function renderMissions(missions) {
   resultCount.textContent = `Showing ${missions.length} of ${allMissions.length} missions`;
   missionList.innerHTML = missions.length
@@ -22,7 +49,7 @@ function renderMissions(missions) {
     : '<p class="no-results">No missions match your search.</p>';
 }
 
-// 5. Turn ONE mission into a card
+// 7. Turn ONE mission into a card
 function renderMission(mission) {
   const lost = mission.landingDate === null;
 
@@ -38,17 +65,9 @@ function renderMission(mission) {
   `;
 }
 
-// 6. Every time you type in the search box, filter and re-show
-searchInput.addEventListener('input', () => {
-  const term = searchInput.value.toLowerCase();
-  const filtered = allMissions.filter(m =>
-    [m.id, m.orbiter, m.highlights, ...m.crew]
-      .join(' ')
-      .toLowerCase()
-      .includes(term)
-  );
-  renderMissions(filtered);
-});
+// 8. Either control changing triggers the same filter function
+searchInput.addEventListener('input', applyFilters);
+orbiterFilter.addEventListener('change', applyFilters);
 
-// 7. Kick it all off
+// 9. Kick it all off
 loadMissions();

@@ -82,3 +82,42 @@ header p { color: var(--muted); margin-top: 0; }
 #search:focus { outline: 2px solid var(--accent); }
 
 #result-count, .no-results { color: var(--muted); }
+
+.program-stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+.program-stats span {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: rgba(79, 140, 255, 0.12);
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.filters {
+  display: flex;
+  gap: 0.75rem;
+}
+
+#search { flex: 1; }
+
+#orbiter-filter {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #2a3350;
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+}
+
+#orbiter-filter:focus { outline: 2px solid var(--accent); }

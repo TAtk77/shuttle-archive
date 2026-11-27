@@ -9,13 +9,22 @@
 <body>
   <header>
     <h1>Space Shuttle Mission Archive</h1>
-    <p>1981–2011 · 135 missions</p>
+    <p class="program-stats">
+      <span>1981–2011</span>
+      <span>135 missions</span>
+      <span>5 orbiters</span>
+    </p>
   </header>
 
-  <div class="controls">
+ <div class="controls">
+  <div class="filters">
     <input type="search" id="search" placeholder="Search missions, orbiters, crew...">
-    <p id="result-count"></p>
+    <select id="orbiter-filter">
+      <option value="">All orbiters</option>
+    </select>
   </div>
+  <p id="result-count"></p>
+</div>
 
   <main id="mission-list"></main>
 
