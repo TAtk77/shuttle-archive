@@ -128,6 +128,136 @@
     "landingSite": "Edwards AFB",
     "crew": ["Eileen Collins", "James Kelly", "Soichi Noguchi", "Stephen Robinson", "Andrew Thomas", "Wendy Lawrence", "Charles Camarda"],
     "highlights": "Return to flight after the Columbia accident, commanded by Eileen Collins."
+  },
+    {
+    "id": "STS-2",
+    "orbiter": "Columbia",
+    "launchDate": "1981-11-12",
+    "launchPad": "39A",
+    "landingDate": "1981-11-14",
+    "landingSite": "Edwards AFB",
+    "crew": ["Joe Engle", "Richard Truly"],
+    "highlights": "First time a crewed spacecraft returned to orbit, proving the shuttle was reusable."
+  },
+  {
+    "id": "STS-5",
+    "orbiter": "Columbia",
+    "launchDate": "1982-11-11",
+    "launchPad": "39A",
+    "landingDate": "1982-11-16",
+    "landingSite": "Edwards AFB",
+    "crew": ["Vance Brand", "Robert Overmyer", "Joseph Allen", "William Lenoir"],
+    "highlights": "First operational shuttle mission and first four-person crew. Deployed two commercial satellites."
+  },
+  {
+    "id": "STS-6",
+    "orbiter": "Challenger",
+    "launchDate": "1983-04-04",
+    "launchPad": "39A",
+    "landingDate": "1983-04-09",
+    "landingSite": "Edwards AFB",
+    "crew": ["Paul Weitz", "Karol Bobko", "Donald Peterson", "Story Musgrave"],
+    "highlights": "Challenger's maiden flight and the first spacewalk of the shuttle program."
+  },
+  {
+    "id": "STS-8",
+    "orbiter": "Challenger",
+    "launchDate": "1983-08-30",
+    "launchPad": "39A",
+    "landingDate": "1983-09-05",
+    "landingSite": "Edwards AFB",
+    "crew": ["Richard Truly", "Daniel Brandenstein", "Dale Gardner", "Guion Bluford", "William Thornton"],
+    "highlights": "First night launch and landing. Guion Bluford becomes the first African American in space."
+  },
+  {
+    "id": "STS-41-D",
+    "orbiter": "Discovery",
+    "launchDate": "1984-08-30",
+    "launchPad": "39A",
+    "landingDate": "1984-09-05",
+    "landingSite": "Edwards AFB",
+    "crew": ["Henry Hartsfield", "Michael Coats", "Judith Resnik", "Steven Hawley", "Richard Mullane", "Charles Walker"],
+    "highlights": "Discovery's maiden flight. Judith Resnik's first spaceflight."
+  },
+  {
+    "id": "STS-41-G",
+    "orbiter": "Challenger",
+    "launchDate": "1984-10-05",
+    "launchPad": "39A",
+    "landingDate": "1984-10-13",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Robert Crippen", "Jon McBride", "Kathryn Sullivan", "Sally Ride", "David Leestma", "Paul Scully-Power", "Marc Garneau"],
+    "highlights": "First seven-person crew. Kathryn Sullivan becomes the first American woman to walk in space."
+  },
+  {
+    "id": "STS-51-J",
+    "orbiter": "Atlantis",
+    "launchDate": "1985-10-03",
+    "launchPad": "39A",
+    "landingDate": "1985-10-07",
+    "landingSite": "Edwards AFB",
+    "crew": ["Karol Bobko", "Ronald Grabe", "David Hilmers", "Robert Stewart", "William Pailes"],
+    "highlights": "Atlantis's maiden flight, a classified Department of Defense mission."
+  },
+  {
+    "id": "STS-61",
+    "orbiter": "Endeavour",
+    "launchDate": "1993-12-02",
+    "launchPad": "39B",
+    "landingDate": "1993-12-13",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Richard Covey", "Kenneth Bowersox", "Story Musgrave", "Jeffrey Hoffman", "Kathryn Thornton", "Claude Nicollier", "Thomas Akers"],
+    "highlights": "First Hubble servicing mission. Corrected the telescope's flawed optics."
+  },
+  {
+    "id": "STS-71",
+    "orbiter": "Atlantis",
+    "launchDate": "1995-06-27",
+    "launchPad": "39A",
+    "landingDate": "1995-07-07",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Robert Gibson", "Charles Precourt", "Ellen Baker", "Gregory Harbaugh", "Bonnie Dunbar", "Anatoly Solovyev", "Nikolai Budarin"],
+    "highlights": "First shuttle docking with the Russian space station Mir, on the 100th U.S. human spaceflight."
+  },
+  {
+    "id": "STS-118",
+    "orbiter": "Endeavour",
+    "launchDate": "2007-08-08",
+    "launchPad": "39A",
+    "landingDate": "2007-08-21",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Scott Kelly", "Charles Hobaugh", "Tracy Caldwell", "Richard Mastracchio", "Dafydd Williams", "Barbara Morgan", "Benjamin Alvin Drew"],
+    "highlights": "Barbara Morgan, Christa McAuliffe's backup for the Teacher in Space program, finally flies to space."
+  },
+  {
+    "id": "STS-125",
+    "orbiter": "Atlantis",
+    "launchDate": "2009-05-11",
+    "launchPad": "39A",
+    "landingDate": "2009-05-24",
+    "landingSite": "Edwards AFB",
+    "crew": ["Scott Altman", "Gregory Johnson", "Michael Good", "Megan McArthur", "John Grunsfeld", "Michael Massimino", "Andrew Feustel"],
+    "highlights": "Fifth and final Hubble servicing mission."
+  },
+  {
+    "id": "STS-133",
+    "orbiter": "Discovery",
+    "launchDate": "2011-02-24",
+    "launchPad": "39A",
+    "landingDate": "2011-03-09",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Steven Lindsey", "Eric Boe", "Benjamin Alvin Drew", "Michael Barratt", "Stephen Bowen", "Nicole Stott"],
+    "highlights": "Discovery's final flight. Retired as the most-flown orbiter in the fleet."
+  },
+  {
+    "id": "STS-134",
+    "orbiter": "Endeavour",
+    "launchDate": "2011-05-16",
+    "launchPad": "39A",
+    "landingDate": "2011-06-01",
+    "landingSite": "Kennedy Space Center",
+    "crew": ["Mark Kelly", "Gregory H. Johnson", "Michael Fincke", "Roberto Vittori", "Andrew Feustel", "Gregory Chamitoff"],
+    "highlights": "Endeavour's final flight. Delivered the Alpha Magnetic Spectrometer to the ISS."
   }
 
 ]
